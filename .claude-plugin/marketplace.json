@@ -1,0 +1,12 @@
+{
+  "name": "aditya_humanizer",
+  "description": "Aditya's personal humanizer plugin.",
+  "owner": { "name": "Aditya" },
+  "plugins": [
+    {
+      "name": "aditya_humanizer",
+      "source": "./",
+      "description": "Rewrites text in the style of real research papers and Wikipedia, using real sources found online, designs slides from SlidesCarnival and Slidesgo templates, and explains text in simple English."
+    }
+  ]
+}

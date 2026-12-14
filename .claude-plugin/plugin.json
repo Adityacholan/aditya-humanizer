@@ -1,0 +1,6 @@
+{
+  "name": "aditya_humanizer",
+  "version": "1.8.0",
+  "description": "Rewrites text in the style of real research papers and Wikipedia, using real sources found online, designs slides from SlidesCarnival and Slidesgo templates, and explains text in simple English.",
+  "author": { "name": "Aditya" }
+}
